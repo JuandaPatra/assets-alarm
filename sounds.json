@@ -5,7 +5,7 @@
     "title": "Classic Alarm Clock",
     "category": "classic",
     "tags": ["classic", "clock", "morning", "wake up"],
-    "cdnUrl": "https://cdn.jsdelivr.net/gh/username/alarm-sounds-cdn@v1.0.0/sounds/classic-alarm.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/JuandaPatra/assets-alarm@v1.0.0/sounds/classic-alarm.mp3",
     "duration": 12,
     "fileSizeKB": 245,
     "createdAt": "2026-02-20"
@@ -16,7 +16,7 @@
     "title": "Nature Birds Chirping",
     "category": "nature",
     "tags": ["nature", "birds", "chirping", "relaxing"],
-    "cdnUrl": "https://cdn.jsdelivr.net/gh/username/alarm-sounds-cdn@v1.0.0/sounds/nature-birds.mp3",
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/JuandaPatra/assets-alarm@v1.0.0/sounds/nature-birds.mp3",
     "duration": 15,
     "fileSizeKB": 300,
     "createdAt": "2026-02-21"
