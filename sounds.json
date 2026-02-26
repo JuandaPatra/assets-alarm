@@ -1,0 +1,24 @@
+[
+  {
+    "id": "classic-alarm",
+    "slug": "classic-alarm-clock",
+    "title": "Classic Alarm Clock",
+    "category": "classic",
+    "tags": ["classic", "clock", "morning", "wake up"],
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/username/alarm-sounds-cdn@v1.0.0/sounds/classic-alarm.mp3",
+    "duration": 12,
+    "fileSizeKB": 245,
+    "createdAt": "2026-02-20"
+  },
+  {
+    "id": "nature-birds",
+    "slug": "nature-birds-chirping",
+    "title": "Nature Birds Chirping",
+    "category": "nature",
+    "tags": ["nature", "birds", "chirping", "relaxing"],
+    "cdnUrl": "https://cdn.jsdelivr.net/gh/username/alarm-sounds-cdn@v1.0.0/sounds/nature-birds.mp3",
+    "duration": 15,
+    "fileSizeKB": 300,
+    "createdAt": "2026-02-21"
+  }
+]
